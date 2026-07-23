@@ -2,9 +2,7 @@
 
 🚧 **Project Status: Active Development (Work in Progress)**
 
-This repository contains an autonomous quadrotor flight control project developed using Python and ROS2.
-
-The project focuses on implementing core flight control algorithms and trajectory generation for autonomous UAV operations. New features and improvements are continuously added as development progresses.
+This project implements autonomous flight control algorithms for quadrotors using Python, ROS2, and MAVROS. It includes autonomous takeoff, landing, waypoint navigation, and geometric trajectory generation for UAV research and development.
 
 ## Features
 
@@ -43,11 +41,17 @@ src/
 - [ ] Obstacle Avoidance
 - [ ] Mission Planning
 - [ ] Multi-UAV Coordination
+- [ ] PID Tuning
+- [ ] Documentation Improvements
+
+## Contributors
+
+- Sahar Ravakhah
 
 ## Installation
 
 ```bash
-git clone https://github.com/shrv797/Quadrotor-Flight-Control-and-Trajectory-Planning.git
+git clone https://github.com/shrv797/quadrotor-flight-control.git
 cd Quadrotor-Flight-Control-and-Trajectory-Planning
 ```
 
@@ -59,4 +63,4 @@ The repository is updated regularly as new algorithms and functionalities are im
 
 ## License
 
-This project is intended for educational and research purposes.
+This project is intended for educational and research purposes only. It is not intended for commercial use or flight-critical applications.
