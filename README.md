@@ -72,7 +72,7 @@ This project implements autonomous flight control algorithms for quadrotors usin
 
 ```bash
 git clone https://github.com/shrv797/quadrotor-flight-control.git
-cd Quadrotor-Flight-Control-and-Trajectory-Planning
+cd quadrotor-flight-control
 ```
 
 Install the required dependencies and build the ROS2 workspace.
