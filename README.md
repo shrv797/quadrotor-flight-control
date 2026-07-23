@@ -24,11 +24,31 @@ This project implements autonomous flight control algorithms for quadrotors usin
 
 ## Project Structure
 
-```
-src/
-├── Land/
-├── Polygons/
-├── Takeoff/
+```text
+.
+├── README.md
+├── Land/    - Autonomous landing algorithms
+│   ├── land_action_client.py
+│   └── land_action_server.py
+│
+├── Takeoff/    - Autonomous takeoff implementation
+│   ├── package.xml
+│   ├── setup.py
+│   ├── setup.cfg
+│   ├── takeoff_action_client.py
+│   ├── takeoff_action_server.py
+│   ├── resource/
+│   ├── takeoff_controller/
+│   └── test/
+│
+└── Trajectory/    - Geometric trajectory generation (Line, Square, Triangle)
+
+    ├── package.xml
+    ├── setup.py
+    ├── setup.cfg
+    ├── line.py
+    ├── square.py
+    └── triangle.py
 ```
 
 ## Roadmap
